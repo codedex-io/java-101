@@ -1,7 +1,7 @@
 // Cooking Mama 👩‍🍳
 // Codédex
 
-public class HelloWorld {
+public class Main {
   public static void main(String[] args) {
     System.out.println("1. Boil water.");
     System.out.println("2. Add pasta.");

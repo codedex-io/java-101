@@ -1,13 +1,18 @@
 // Error Logs 😑
 // Codédex
 
-public class HelloWorld {
+public class Main {
   public static void main(String[] args) {
-    System.err.println("Connecting to server…"); // The program attempts to establish a connection to a server.
-    System.err.println("Error: Connection timed out."); // The attempt to connect to the server failed because the connection took too long.
-    System.err.println("Retrying…"); // The program is going to restart
+    /**
+      * RuneScape (2001)
+      * A medieval fantasy MMORPG
+    */
+    
+    // OMG why is the s lowercase? Can someone fix?
+    System.out.println("Welcome to RuneScape\n");
 
-    // System.err.println() is used to print error messages! 😵😵❌
-    // It is similar to System.out.println() but is used to print error messages.
+    System.out.println("Choosing a Display Name"); // Oh oh there's typo...
+    System.out.println("Before you get started, you'll need to pick a unique display");
+    System.out.println("name. Please follow the instructions on the open interface to set your name.");
   }
 }

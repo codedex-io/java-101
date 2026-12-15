@@ -3,8 +3,8 @@
 
 /**
  * Hi! I'm Ellie, the author of this course! ✨
- * I'm from Chicago 🇺🇸, and in my free time, I like to rock climb 🧗‍♀️ and try new food 🍱.
- * I hope you enjoyed this chapter! Things are about to get even more fun in the next one. See you there!
+ * I'm from Chicago 🇺🇸, and I like to rock climb 🧗‍♀️ and try new food 🍱.
+ * I hope you liked this chapter! It's about to get fun in the next one. See you there!
  */
 
 public class Main {

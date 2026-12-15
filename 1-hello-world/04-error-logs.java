@@ -1,11 +1,11 @@
-// Error Logs 😑
+// Error Logs 🏰
 // Codédex
 
 public class Main {
   public static void main(String[] args) {
     /**
       * RuneScape (2001)
-      * A medieval fantasy MMORPG
+      * A medieval fantasy MMORPG 
     */
     
     // OMG why is the s lowercase? Can someone fix?

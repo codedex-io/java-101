@@ -2,9 +2,9 @@
 // Codédex
 
 /**
- * Write a little bit about yourself here. What's your name? Where are you from? What do you do?
- *  
- * I'm a comment, and I want to say hi! 👋
+ * Hi! I'm Ellie @ Codédex, the author of this course! ✨
+ * I'm from Chicago, IL! 🇺🇸 And I like to rock climb 🧗‍♀️ and try new food 🍱 on my free time.
+ * I hope you liked the chapter! It’s about to get fun in the next one! See you there!
  */
 
 public class Main {

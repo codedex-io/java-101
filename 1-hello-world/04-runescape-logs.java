@@ -1,4 +1,4 @@
-// Error Logs 🏰
+// RuneScape Logs 🏰
 // Codédex
 
 public class Main {

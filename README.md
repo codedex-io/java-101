@@ -13,7 +13,7 @@ Welcome to the Java course! Here, you will find all the solutions to the Codéde
 
 - [`hello-world`](https://github.com/codedex-io/java-101/blob/main/1-hello-world/02-hello-world.java)
 - [`cooking-mama`](https://github.com/codedex-io/java-101/blob/main/1-hello-world/03-cooking-mama.java)
-- [`error-logs`](https://github.com/codedex-io/java-101/blob/main/1-hello-world/04-error-logs.java)
+- [`runescape-logs`](https://github.com/codedex-io/java-101/blob/main/1-hello-world/04-runescape-logs.java)
 - [`spotify-wrapped`](https://github.com/codedex-io/java-101/blob/main/1-hello-world/05-spotify-wrapped.java)
 
 ## Variables

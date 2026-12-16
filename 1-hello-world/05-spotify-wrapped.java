@@ -9,14 +9,14 @@
 
 public class Main {
   public static void main(String[] args) {
-    System.out.println("========== 🎵 Music Wrapped 🎵 ==========");
+    System.out.println("==== 🎵 Spotify Wrapped 🎵 ====");
 
-    System.out.println("Blowing Smoke");   // Gracie Abrams
-    System.out.println("Amoeba");          // Clairo
-    System.out.println("Fantasy");         // Luna Li
-    System.out.println("Bad Dream");       // Wallows
-    System.out.println("THE BOTTOM");      // MICHELLE
+    System.out.println("Blowing Smoke - Gracie Abrams");
+    System.out.println("Amoeba -  Clairo");        
+    System.out.println("Fantasy- Luna Li");
+    System.out.println("Bad Dream - Wallows");
+    System.out.println("THE BOTTOM - MICHELLE");
     
-    System.out.println("======= 🎵 🎵 🎵 🎵 🎵 🎵 🎵 🎵 ========");
+    System.out.println("===== 🎵 🎵 🎵 🎵 🎵 🎵 🎵 🎵 =====");
   }
 }

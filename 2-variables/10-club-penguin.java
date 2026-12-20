@@ -7,9 +7,11 @@ public class Main {
   public static void main(String[] args) {
 
     Scanner scanner = new Scanner(System.in);
+    
     double exchangeRate = 0.0045;
 
     System.out.print("Welcome to the Club Penguin money converter!");
+    
     System.out.print("How many coins do you have? ");
     int coins = scanner.nextInt(); 
 

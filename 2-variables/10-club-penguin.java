@@ -15,7 +15,7 @@ public class Main {
 
     double dollars = coins * exchangeRate;
         
-    System.out.println("You have the following amount of dollars:");
+    System.out.print("You have: $");
     System.out.println(dollars);
   }
 }

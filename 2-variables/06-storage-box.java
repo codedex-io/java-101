@@ -3,12 +3,12 @@
 
 public class Main {
   public static void main(String[] args) {
-    int livingRoom = 15;
-    int masterBedroom = 45;
-    int bathroom = 10;
+    int books = 25;
+    int clothing = 8;
+    int bathroomSupplies = 18;
 
-    System.out.println(livingRoom);
-    System.out.println(masterBedroom);
-    System.out.println(bathroom);
+    System.out.println(books);
+    System.out.println(clothing);
+    System.out.println(bathroomSupplies);
   }
 }

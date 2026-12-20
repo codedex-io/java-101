@@ -3,12 +3,12 @@
 
 public class Main {
   public static void main(String[] args) {
-    int books = 25;
-    int clothing = 8;
-    int bathroomSupplies = 18;
+    int socks = 8;
+    int underwear = 7;
+    int toiletries = 5;
 
-    System.out.println(books);
-    System.out.println(clothing);
-    System.out.println(bathroomSupplies);
+    System.out.println(socks);
+    System.out.println(underwear);
+    System.out.println(toiletries);
   }
 }

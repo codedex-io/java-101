@@ -10,7 +10,8 @@ public class Main {
     
     double exchangeRate = 0.0045;
 
-    System.out.print("Welcome to the Club Penguin money converter!");
+    System.out.println("Welcome to Club Penguin! 🐧");
+    System.out.println();
     
     System.out.print("How many coins do you have? ");
     int coins = scanner.nextInt(); 
